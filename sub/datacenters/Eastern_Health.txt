@@ -1,6 +1,6 @@
-trojan://hrmaz6bg-cjx0-7hxd-zc4c-8fm5rix1vj6w@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-02 | 19:16 ]
-trojan://g6ydpbx5-w8dv-5acu-pmwp-jxvthyc4qo8f@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://p8z2vzo4-w0sz-hxe1-o8l9-jz8uzv66pcv6@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://sj70ts7e-intk-sxp3-8pp6-aj8uu3cpsbpy@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-04 | 10:46 ]
+trojan://mhy014or-322j-9e5p-5eac-e3x3nhbk6bva@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://se3gbzup-20cv-j70y-etr9-sgya78t9ke2c@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://1a5b24bc-6180-4fa7-922d-ba7ee8a7a2b7@103.18.49.100:443?type=ws&security=tls&path=/id-pusat&sni=support.zoom.us.cyylr.eu.cc&fp=chrome#AU 🇦🇺 ┇ VLESS-WS-TLS - Eastern Health ┇ 103.18.49.100
-trojan://l38u21vx-vxgp-5oug-2onf-twnbda2iruib@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://c9ay3n3y-iuiu-1rkj-day2-uj1dwjokmbi3@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://oza20t0i-ulqx-6v4j-tdaq-98odwjyc6j6x@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://spzps5v3-jiae-2jec-100h-b7npv62xzfz7@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,7 +1,8 @@
-trojan://oqab65yv-4z7e-1ho6-qv7x-c40qqdk45pcl@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-26 | 22:36 ]
-trojan://yhggtt97-twem-zw3h-sp5g-0fsxu0b06043@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://zt9buvdb-cic9-zfm5-hu1v-x7y9gth6nfh3@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://62995b2a-8f82-41f8-ac80-dfdfc1253e76@se2.h1cloud.net:25191?type=xhttp&security=reality&path=/astral-edge-h1&sni=a8687er.se2.h1clayd.click&pbk=_Cb2FzFDVi9blwCb_5V0NZue6wt-U6GL0N_-OX8NGGA&sid=55328e423218ee9b#US 🇺🇸 ┇ VLESS-XHTTP-RLT - AS-WAVE-1 ┇ 82.27.77.237
-vless://d92038b6-b470-4267-9c69-2c649bf3f4a4@8ba6c3t.nl2.h1clayd.click:443?type=tcp&security=reality&sni=8ba6c3t.nl2.h1clayd.click&fp=chrome&pbk=43bHrvqzL5Sw8lvtDSE3LAlp_0WbixVc7nYcAf17bhg&sid=16b6715de8577aaa#US 🇺🇸 ┇ VLESS-TCP-RLT - AS-WAVE-1 ┇ 82.27.77.166
-trojan://t9ixtbiv-ylqx-4q4c-g2z3-xm37rcaixkpr@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://17z7oy90-e5po-pc0i-5uiv-802g0ylbsgjw@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://1w9na89r-19q2-e2zo-wgjh-vekz6iym51i0@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-04 | 10:46 ]
+trojan://roe5p723-sty8-mi0l-nb4s-d6j6les4h5d5@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://phwnyqqf-sk0u-dm62-94tu-v7qwc4a10y72@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@ac08d6g.nl9.h1clayd.click:443?type=grpc&security=reality&sni=ac08d6g.nl9.h1clayd.click&fp=firefox&pbk=kGlpQIMjtHkUMv1D1uTNrupwZaPphFWMthH_jdlR3SQ&sid=203d76e52ac3e4d8#US 🇺🇸 ┇ VLESS-GRPC-RLT - AS-WAVE-1 ┇ 82.27.77.201
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?type=grpc&security=reality&sni=717252g.nl8.h1clayd.click&fp=ios&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28#US 🇺🇸 ┇ VLESS-GRPC-RLT - AS-WAVE-1 ┇ 82.27.77.198
+vless://c379d8e4-c67d-42ec-a3ed-ca99d1ad0546@es2.h1cloud.net:25535?type=tcp&security=reality&sni=www.microsoft.com&fp=chrome&pbk=Jh7CocBJSA55VZcLfXwXwoQ_Hi5pV-L1vv1SY-IrSh4&sid=7642ce57308852e7#US 🇺🇸 ┇ VLESS-TCP-RLT - AS-WAVE-1 ┇ 82.27.77.181
+trojan://8uuq0phh-y2s2-3r7x-2iev-nn2v9ja4q9ci@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://1h12c5a9-6dtp-jrf3-ln3f-yt6yya1cl0ew@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

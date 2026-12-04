@@ -1,6 +1,6 @@
-trojan://kfx3w5pc-uqjq-ci1q-rtdh-4emclrlbf51f@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
-trojan://x47r0tcb-tl8y-cqyl-o6t7-hqtmjdse7hkf@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://qrcxd2jr-xnl4-gho4-wzps-g61o7mlfnjpr@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-tuic://80747420-96c4-4a2f-83e6-eea4e46beb09:80747420-96c4-4a2f-83e6-eea4e46beb09@drhystuichdfy.samanidempire.org:41053?sni=drhystuichdfy.samanidempire.org&congestion_control=cubic&udp_relay_mode=native&alpn=h3#XX 🏳️ ┇ TUIC-TCP-NTLS ┇ None
-trojan://kenavmup-4k4f-456r-dktg-3o7afwoaxj2f@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://acw6sfb4-eh2o-ckho-y6xe-a7r9s4pb56el@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://0cfm81gu-l54i-jo5m-ek8t-xxolrfszzzhn@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-04 | 10:46 ]
+trojan://rtdtbpqh-l2lv-26b8-8b61-wbchueh7ivcy@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://qol4k554-9m3o-wtz0-siyj-33czwthpzdpw@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?sni=quick2.634570.xyz&congestion_control=bbr&udp_relay_mode=native&alpn=h3#US 🇺🇸 ┇ TUIC-TCP-NTLS - NTT-DATA-2914 ┇ 198.247.70.193
+trojan://l6jsswvx-x5vr-t68o-50bv-p2fq9i10atc2@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://0fjip7ho-9b49-vqya-90uq-2jl6f4csd96u@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
