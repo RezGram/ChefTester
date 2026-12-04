@@ -1,13 +1,13 @@
-trojan://fx8dzyjt-2xme-p2ri-8m28-6pyx4teao7kh@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-04 | 19:29 ]
-trojan://fh66yy7f-kj4c-lp6t-kxrv-l8o8v6rjahh7@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://7a9x85hr-6jex-0myb-j95x-kdkcmwo0leaa@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kyiv.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.29
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.chernigov.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.36.33
+trojan://0vnqxwmf-dxnn-6pmv-71f2-fmhnsvn0dmyn@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 02:47 ]
+trojan://35ei2vqw-fcsi-nod9-fk2k-t4v964g78bup@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://we9sddm6-m431-4bao-7uu7-r807bu87l5xk@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kherson.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.179
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.odesa.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.196
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kiev.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.36.141
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.odessa.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.197
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.chernigov.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.36.33
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kyiv.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.29
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.ivano-frankivsk.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.171
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kharkov.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.36.18
-trojan://bq68thq7-z3j4-y6bv-iwdz-3xa5gmt983g8@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://8yi6ty6l-i7qd-zpmv-xxxe-bk971ubxcn3c@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kiev.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.36.141
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.odessa.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.197
+trojan://g8pmtyb1-3plc-rhuv-rw5m-w408kedgxrl8@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://47hx9l8h-ttd0-ld8s-e0tj-i82avevapnwh@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

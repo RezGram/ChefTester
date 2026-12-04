@@ -1,11 +1,11 @@
-trojan://53kwp1ej-rjh1-xwkw-jw1d-7hlj9t7b8ran@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-04 | 19:29 ]
-trojan://96faxr5a-tiok-84zn-cy6b-fge9avdon9i0@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://77f55hbd-ig86-i0rg-f8yq-y4rh95kv6r9l@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://32a54ab1-4f8f-4cc3-b6d3-433843f29e14@185.226.92.117:38630?type=tcp&security=mohammad#TR 🇹🇷 ┇ VLESS-TCP-MOHAMMAD - Big Core LLC ┇ 185.226.92.117
+trojan://khkwdbl5-up91-ccv8-mqst-i0g45wzemrs7@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 02:47 ]
+trojan://sd81ec2t-ggu2-i1yl-tf88-9xwc7hde2c1i@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://mjfq2wrl-ik8h-iyf4-fmi8-mblhpe4d9qoe@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://a4b4dbc4-c9c5-4360-9e9c-d6019118e318@185.226.95.155:80?type=tcp&security=none#TR 🇹🇷 ┇ VLESS-TCP-NTLS - Big Core LLC ┇ 185.226.95.155
-vless://29187105-4fb1-4586-b3d0-a136859afcc9@gold3.ertebatgoostar.ir:8443?type=tcp&security=tls&sni=gold3.ertebatgoostar.ir&fp=chrome&flow=xtls-rprx-vision#TR 🇹🇷 ┇ VLESS-TCP-TLS - Big Core LLC ┇ 185.226.94.208
 vless://a8fe2e9f-fde7-44c1-9cf6-9a0bdea50d99@185.226.92.106:80?type=xhttp&security=reality&sni=journalofbigdata.springeropen.com.p30day.ir&fp=chrome&pbk=40P2evGAFzizxEJ7NzAbL9eBCGxJk7YE6d1le-Qij0s&sid=db86aba349ac#TR 🇹🇷 ┇ VLESS-XHTTP-RLT - Big Core LLC ┇ 185.226.92.106
-vmess://eyJ2IjoiMiIsInBzIjoiVFIgXHVkODNjXHVkZGY5XHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEJpZyBDb3JlIExMQyBcdTI1MDcgMTg1LjIyNi45Mi4xNTAiLCJhZGQiOiJwb29sLmFyb3Nha2Zvcm9zaC5pciIsInBvcnQiOjU5NDEsImlkIjoiMjZmM2RjNzktYzFhNS00MGFhLWI5ZGQtNjQzNmI1ZTQxODhlIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUifQ
+vless://29187105-4fb1-4586-b3d0-a136859afcc9@gold3.ertebatgoostar.ir:8443?type=tcp&security=tls&sni=gold3.ertebatgoostar.ir&fp=chrome&flow=xtls-rprx-vision#TR 🇹🇷 ┇ VLESS-TCP-TLS - Big Core LLC ┇ 185.226.94.208
+vless://32a54ab1-4f8f-4cc3-b6d3-433843f29e14@185.226.92.117:38630?type=tcp&security=mohammad#TR 🇹🇷 ┇ VLESS-TCP-MOHAMMAD - Big Core LLC ┇ 185.226.92.117
 vless://1ae6bff4-1516-44f3-b9da-87bcab5191b1@185.226.93.120:8443?type=tcp&security=reality&sni=play.google.com&fp=safari&flow=xtls-rprx-vision&pbk=VQtNAOH-O0dwJVIx4gyBgi2VRD4HJh3qLKm6tpAvigA&sid=c6906dcafe931ef2#TR 🇹🇷 ┇ VLESS-TCP-RLT - Big Core LLC ┇ 185.226.93.120
-trojan://gjur5nay-r27y-rmmq-w3yq-tv90yq7q1g43@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://gn5wjo71-kk01-g89g-a4du-d2cnawvgv3tw@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vmess://eyJ2IjoiMiIsInBzIjoiVFIgXHVkODNjXHVkZGY5XHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEJpZyBDb3JlIExMQyBcdTI1MDcgMTg1LjIyNi45Mi4xNTAiLCJhZGQiOiJwb29sLmFyb3Nha2Zvcm9zaC5pciIsInBvcnQiOjU5NDEsImlkIjoiMjZmM2RjNzktYzFhNS00MGFhLWI5ZGQtNjQzNmI1ZTQxODhlIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUifQ
+trojan://mtj7zz3c-5zmy-7lj1-01ra-n08s36zauhdt@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://jlzfirpc-uyf0-q9ui-xu8i-tr3cg9u0px5j@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
