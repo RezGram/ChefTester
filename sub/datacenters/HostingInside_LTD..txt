@@ -1,9 +1,9 @@
-trojan://855jjt6d-gj4l-puqz-jjos-wdu4uax31098@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-04 | 10:46 ]
-trojan://gnc5qn95-9sql-rwcl-k0qt-ata1oyo6fmam@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://ahnmd92o-omd6-voyr-7ib7-5edtbvp1r31k@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://YWVzLTI1Ni1nY206OG42cHdBY3JydjJwajZ0RlkycDNUYlE2@2.58.242.43:33992#TW 🇹🇼 ┇ SHADOWSOCKS-TCP-NTLS - HostingInside LTD. ┇ 2.58.242.43
+trojan://ssvaqfi7-95n2-5ywq-xm6u-1sztii9q69eu@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-04 | 19:29 ]
+trojan://ypaz609r-i3tw-bjjo-kg97-32y2jh2j3av2@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://nxufbpv4-2g4r-7ke7-t93f-5j5thk6xzouv@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyYWZiYzk3NDAwY2E3MWM4ZjMzMDZmOTg0M2E2ZTFjMg@2.58.241.42:443#TW 🇹🇼 ┇ SHADOWSOCKS-TCP-NTLS - HostingInside LTD. ┇ 2.58.241.42
 ss://YWVzLTI1Ni1nY206OG42cHdBY3JydjJwajZ0RlkycDNUYlE2@2.58.242.157:33992#TW 🇹🇼 ┇ SHADOWSOCKS-TCP-NTLS - HostingInside LTD. ┇ 2.58.242.157
+ss://YWVzLTI1Ni1nY206OG42cHdBY3JydjJwajZ0RlkycDNUYlE2@2.58.242.43:33992#TW 🇹🇼 ┇ SHADOWSOCKS-TCP-NTLS - HostingInside LTD. ┇ 2.58.242.43
 ss://YWVzLTI1Ni1nY206eHBRd3lWNFc1RmRBNk5NQU5KSng3M1VT@2.58.241.45:38033#TW 🇹🇼 ┇ SHADOWSOCKS-TCP-NTLS - HostingInside LTD. ┇ 2.58.241.45
-trojan://av7k5zzr-8dd3-a9z1-5qgf-axawubfhse67@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://fm33sup3-btyf-9pp9-lpep-bxs5vyoj30b8@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://fvdt3ezl-9bzq-3uyx-x87c-bzlb21mfkmqj@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://hadvg7xj-plmf-u5g3-m2ih-cg687z69hrum@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

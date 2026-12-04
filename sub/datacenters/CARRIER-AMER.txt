@@ -1,9 +1,9 @@
-trojan://jwyopxz1-hf61-r562-vhrm-o8hsb0vbbvs4@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-04 | 10:46 ]
-trojan://u822fnqo-q8uz-vrz2-b392-qizua09u580b@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://fklhhmb0-mj6g-o23s-icy3-3gm27kvouyv4@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://wfu9w3q7-wbhf-fn5f-849h-h42azsgtswk7@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-04 | 19:29 ]
+trojan://r2y6f09d-kheo-evdl-y1xg-3dqg0rgebrsd@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://66zdh87o-msrx-nw4h-eky8-uo4ariwiq3u6@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://40c708ca-42e4-4224-a12d-1dbd7ef1e0b7@161.145.150.77:8880?type=ws&security=none&path=/Telegram🇨🇳 @WangCai2 /?ed=2560#US 🇺🇸 ┇ VLESS-WS-NTLS - CARRIER-AMER ┇ 161.145.150.77
 trojan://Aimer@161.145.150.14:443?sni=agepy.ambercc.filegear-sg.me&peer=agepy.ambercc.filegear-sg.me&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - CARRIER-AMER ┇ 161.145.150.14
-trojan://Aimer@161.145.150.29:2083?sni=epcca.ambercc.filegear-sg.me&peer=epcca.ambercc.filegear-sg.me&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - CARRIER-AMER ┇ 161.145.150.29
 trojan://Aimer@161.145.150.26:2087?sni=epcca.ambercc.filegear-sg.me&peer=epcca.ambercc.filegear-sg.me&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - CARRIER-AMER ┇ 161.145.150.26
-trojan://ryz2zwno-onjw-7vl6-te2g-tclkbjnkrndz@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://qzn8o7po-sk9m-owjb-1e8t-3tybv8bcwtrb@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://Aimer@161.145.150.29:2083?sni=epcca.ambercc.filegear-sg.me&peer=epcca.ambercc.filegear-sg.me&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - CARRIER-AMER ┇ 161.145.150.29
+trojan://7xx1pugs-yrd5-bfn7-w7ew-u72kn93dpziy@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://3spc95ld-jkuy-04rn-38lm-7kzlmvogmf5c@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
