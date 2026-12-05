@@ -1,10 +1,9 @@
-trojan://f6xe412g-4i0z-51js-587b-eigfaxrt9xzi@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 07:54 ]
-trojan://w13d0pcp-k5ae-jc37-vbic-yjnazrdykhr5@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://igb41htb-uhbj-p7qx-ep2s-hjdspxuf673m@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://mzlvq0vc-alr9-59ah-qoi7-u716pk3m3gi8@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 17:52 ]
+trojan://ysyb098e-3qyr-llea-nx35-nnmvtloegwpr@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://ufxxls9t-3scq-d150-d0ja-ysrx6zz4dgfk@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://3a0b4764-9a78-48a9-be8b-7d7d66d0a92b@95.56.251.86:443?type=tcp&security=reality&sni=kodorm.com&fp=chrome&flow=xtls-rprx-vision&pbk=JuYKqCLiKQWzhFnRQQzinaqWLS372OpyfFPobQ6IrG0&sid=9237e60cd3088a4a#KZ 🇰🇿 ┇ VLESS-TCP-RLT - JSC Kazakhtelecom ┇ 95.56.251.86
-vless://a293bea2-63cb-4e17-aa39-48651d8d3a13@kz2.sky-vault.top:443?type=raw&security=reality&sni=kz2.sky-vault.top&fp=chrome&flow=xtls-rprx-vision&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&sid=ae64c9b46bff174a#KZ 🇰🇿 ┇ VLESS-RAW-RLT - JSC Kazakhtelecom ┇ 95.57.50.158
-vmess://eyJ2IjoiMiIsInBzIjoiS1ogXHVkODNjXHVkZGYwXHVkODNjXHVkZGZmIFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gSlNDIEthemFraHRlbGVjb20gXHUyNTA3IDkyLjQ2LjEwOC4xMDYiLCJhZGQiOiI5Mi40Ni4xMDguMTA2IiwicG9ydCI6ODAsImlkIjoiZWNiYTViMzMtZjc2OC00ZDhhLWIwMDQtYjI5ZThlNWM2NzZmIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoiYXV0byIsInBhdGgiOiIvIn0
 vless://495b41a9-d042-4af9-8551-feecf54db99e@178.88.172.119:443?type=tcp&security=reality&sni=kodorm.com&fp=chrome&flow=xtls-rprx-vision&pbk=JuYKqCLiKQWzhFnRQQzinaqWLS372OpyfFPobQ6IrG0&sid=9237e60cd3088a4a#KZ 🇰🇿 ┇ VLESS-TCP-RLT - JSC Kazakhtelecom ┇ 178.88.172.119
+vmess://eyJ2IjoiMiIsInBzIjoiS1ogXHVkODNjXHVkZGYwXHVkODNjXHVkZGZmIFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gSlNDIEthemFraHRlbGVjb20gXHUyNTA3IDkyLjQ2LjEwOC4xMDYiLCJhZGQiOiI5Mi40Ni4xMDguMTA2IiwicG9ydCI6ODAsImlkIjoiZWNiYTViMzMtZjc2OC00ZDhhLWIwMDQtYjI5ZThlNWM2NzZmIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoiYXV0byIsInBhdGgiOiIvIn0
 vless://392fcc7e-b995-11f1-a6b7-1b2272a86bd5@89.218.15.90:10002?type=ws&security=tls&path=/vpnjantit&sni=kz1.vpnjantit.com#KZ 🇰🇿 ┇ VLESS-WS-TLS - JSC Kazakhtelecom ┇ 89.218.15.90
-trojan://p6sibvvd-09r2-5xo3-qihf-tj8xq97xmnop@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://74lx6d6p-yc01-r4vn-wf4w-j0hqxyto88j0@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://d0quyhxg-oalq-6i0v-o424-q0652qtmet9o@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://ytcy8g84-ddqg-z7ba-d8ui-0yk4oxkyar04@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

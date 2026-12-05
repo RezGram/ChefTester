@@ -1,8 +1,8 @@
-trojan://hmbssvfk-bo5t-k2ue-exhc-vopc979yi03v@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 07:54 ]
-trojan://yofgv94v-79r7-6m2v-sm3f-92xy3ttgefcb@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://uaoxzelo-hrl6-ov4r-ek8z-0b7iryr09tiz@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://ft367jx0-vrd7-w9v3-akja-daqu0i9savv8@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 17:52 ]
+trojan://jkxao3sn-px3p-1njr-77sm-w4v0fzrlthhw@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://c5awfoq5-684k-arla-r4ds-lgeq4vbgyzc6@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://0773c95e-21b5-4c6f-a471-3a48ed43521f@213.182.201.11:3090?type=grpc&security=none#EG 🇪🇬 ┇ VLESS-GRPC-NTLS - AjyalFi Company for Information and Communication Technology LLC ┇ 213.182.201.11
 vless://83182e55-2298-405d-b4f8-797e47b50174@213.182.201.57:3090?type=grpc&security=none#EG 🇪🇬 ┇ VLESS-GRPC-NTLS - AjyalFi Company for Information and Communication Technology LLC ┇ 213.182.201.57
 vless://894cf78c-0dad-43b5-a09d-3f64b0c478e4@213.182.201.18:3090?type=grpc&security=none#EG 🇪🇬 ┇ VLESS-GRPC-NTLS - AjyalFi Company for Information and Communication Technology LLC ┇ 213.182.201.18
-vless://0773c95e-21b5-4c6f-a471-3a48ed43521f@213.182.201.11:3090?type=grpc&security=none#EG 🇪🇬 ┇ VLESS-GRPC-NTLS - AjyalFi Company for Information and Communication Technology LLC ┇ 213.182.201.11
-trojan://na7c2kj9-3s1t-up0b-zg08-s4g2h1ynjvi9@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://8go0u60b-i4n1-4lwn-0u3p-w2lc56zbc5rm@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://9zukmn7g-i3kr-nblu-663g-b3cr9j1x2sx0@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://vu4mq8av-y6wd-cmh0-qnpr-51zprlym1t0l@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

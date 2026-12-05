@@ -1,7 +1,7 @@
-trojan://8dzbszwq-v0eh-zmuc-7uyu-a6sfyy4bh7jl@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 07:54 ]
-trojan://kmqv6stj-alpz-t7kx-4ixv-03hpae49ot4u@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://2cu0dsp5-vwtr-ifkh-lrzp-iatrrab04t19@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://64nx8hby-sqei-472y-umlm-0j2ef49j9wh2@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 17:52 ]
+trojan://j9d8817q-sk6r-83mw-nji4-90297llct3ln@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://fenuesc5-e271-0h9y-xosk-0iyfrc9wqrbc@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://2f1cc1d7-dfbe-46b1-8bec-ed1cd4fd57ea@93.126.50.231:51234?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Azarakhsh Ava-e Ahvaz Co ┇ 93.126.50.231
 vless://1073a3f2-dc7c-46fb-aa7c-4378d4b27785@asl3.feeliran.org:449?type=tcp&security=tls#IR 🇮🇷 ┇ VLESS-TCP-TLS - Azarakhsh Ava-e Ahvaz Co ┇ 95.38.72.20
-trojan://rgg5l9nt-hmt3-ypov-ak5q-0t1vt3gnghcv@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://2s5gw1wl-z6yi-yna0-qzkt-r5d8wlsaa950@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://ltc0elp0-g0bg-zqf2-c8io-jaohj38476qq@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://wpvpdcaw-no83-i7zm-mahe-b45hrvt1xhqj@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

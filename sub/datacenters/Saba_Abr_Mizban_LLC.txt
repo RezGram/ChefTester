@@ -1,7 +1,6 @@
-trojan://z0vtcr8g-wdgv-63pd-64c9-zgvffve25t06@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 07:54 ]
-trojan://2grp94tn-5qun-ip1y-4of9-lsyluyqkbnhe@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://vvjy24sq-b8q7-bwtr-c3x7-iy305aju56i5@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://3b42c5de-276f-41db-bd4e-b79038af4b0c@tamland.ir:2082?type=ws&security=none&path=/#IR 🇮🇷 ┇ VLESS-WS-NTLS - Saba Abr Mizban LLC ┇ 185.226.142.142
+trojan://1szmfzku-mj90-kby3-8ihp-e30455i6a75p@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 17:52 ]
+trojan://iuced4y6-ppsg-cdpa-iewn-9sc95x0w1asy@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://iq69g2lr-bjed-0lq5-xbls-3oz1sjud1k3r@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://30fcec7f-164b-465c-87f4-b93784a6056b@185.226.140.140:8880?type=ws&security=none&path=/#IR 🇮🇷 ┇ VLESS-WS-NTLS - Saba Abr Mizban LLC ┇ 185.226.140.140
-trojan://ropgabf5-8xd9-nb7b-acmn-hn95iqo214c5@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://herheo6l-4y8y-k80j-a51g-q3ggdfr0dyt4@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://uywarbsh-9amz-dxh1-ve3h-pzpoy6mlmtyk@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://w2cg1qk1-g7sn-pelh-dm52-8gtp426d0qja@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

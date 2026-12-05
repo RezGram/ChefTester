@@ -1,7 +1,7 @@
-trojan://xrmiy4cl-lss5-i7wi-vyal-53a1ldj3k6ye@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 07:54 ]
-trojan://f5smtkz6-476l-gizo-pzmp-bd2q9pb2pmpr@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://xhm3g7cq-xk92-z2zt-geca-z3rdpfmr7kn3@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://iexd9687-p1to-du8q-nygv-96v0o0odhnpq@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 17:52 ]
+trojan://dvd4ne85-gkan-6ru6-cidb-64o36suin2m9@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://8ceqgsj3-nq7q-l0o8-rion-ifa6ve11m4u1@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://086d7ac4-72c9-46e6-bd40-c925715ceb88@qlql-b.catcat321.com:20082?sni=hk.catxstar.com&peer=hk.catxstar.com&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - Nearoute Limited ┇ 157.254.38.210
 vmess://eyJ2IjoiMiIsInBzIjoiSlAgXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIE5lYXJvdXRlIExpbWl0ZWQgXHUyNTA3IDExNi4yMDYuOTIuMTgwIiwiYWRkIjoiMTE2LjIwNi45Mi4xODAiLCJwb3J0Ijo0NDMsImlkIjoiYTdlMjY1NDUtMGZiOC00ZDUwLTk0YmMtMzc0MGQ1N2EzM2U4IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJwYXRoIjoiLyJ9
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20051?sni=hk.catxstar.com&peer=hk.catxstar.com&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - Nearoute Limited ┇ 157.254.38.210
-trojan://7hlfsfff-k8pf-wc6c-tzme-4fofjc5a8wzi@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://j5n4b89s-lq0t-8k1m-7b7m-o0lpjo0gkl1w@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://chg55d8n-rqob-vkwx-jxku-x0jszm6umigt@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://y2vuqycq-oztl-hq6l-efz7-7q3i9r1xg1sh@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,6 +1,7 @@
-trojan://kpx620ne-sydc-mnpk-r7aa-2bfd1yep332n@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 07:54 ]
-trojan://bihwyxxk-6rlh-n3pp-fa6w-nd95lx88v9ut@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://p0eev8j7-kjqz-gutq-g0fg-1fgkg64tw5v7@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://d1nf8qci-xmng-7jmh-xply-q3a3nkmpx6bd@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 17:52 ]
+trojan://uunz71x8-jakt-0ki4-qmow-5hmx28ovak5m@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://rp8rw2d1-wd2e-smbo-c9gy-3csm9yyrq4w4@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://219762a7-b918-4e2b-8a3d-d309ef98bb61@45.195.111.108:443?type=tcp&security=reality&sni=storage.yandex.net&fp=chrome&flow=xtls-rprx-vision&pbk=7zd9mJilgjOrg_ohtw23Vmio-pdnYqeP_r-kiWt87Cg&sid=f4b4a6365558ea2e#MU 🇲🇺 ┇ VLESS-TCP-RLT - CONSOLE-CONNECT-ASN ┇ 45.195.111.108
-trojan://ff6j0cfn-qez4-zw4o-6rcd-t7f23rvnhi2h@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://irm8ajzk-kk3m-s70q-83kb-2mpfgkdsnjze@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://43df00c9-f209-4773-b1cc-48e175bfb606@45.195.111.77:443?type=tcp&security=reality&sni=storage.yandex.net&fp=firefox&flow=xtls-rprx-vision&pbk=7zd9mJilgjOrg_ohtw23Vmio-pdnYqeP_r-kiWt87Cg&sid=f4b4a6365558ea2e#MU 🇲🇺 ┇ VLESS-TCP-RLT - CONSOLE-CONNECT-ASN ┇ 45.195.111.77
+trojan://p6v4pv3r-rqx6-7rud-twd9-w4fdpjjszbzw@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://ccknrg3n-kdw9-5ydo-45hg-53nrx4o49t1x@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,7 +1,6 @@
-trojan://k1jpiqc0-jxfj-aeus-qs0n-uq2qwfhjvmtz@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 07:54 ]
-trojan://62wx1yw2-dse0-rf1m-8bsk-s8cytazojlhr@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://xg8zx0o3-ol35-72xg-eq25-pud9ulkgc4m0@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://t4o798mj-f408-vii2-02xb-b957k8j1yoq6@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 17:52 ]
+trojan://4u49373h-yl49-9l90-48zd-2tqffk7zhqeo@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://vqx24sdq-pkk6-v7m1-a612-uduc558d8xnh@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?type=grpc&security=reality&sni=717252g.nl8.h1clayd.click&fp=ios&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28#US 🇺🇸 ┇ VLESS-GRPC-RLT - AS-WAVE-1 ┇ 82.27.77.199
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@961ec0g.nl13.h1clayd.click:443?type=grpc&security=reality&sni=961ec0g.nl13.h1clayd.click&fp=chrome&pbk=xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA&sid=6d289ff0f47c0aac#US 🇺🇸 ┇ VLESS-GRPC-RLT - AS-WAVE-1 ┇ 82.27.77.108
-trojan://1vvofwl0-g4m0-3kp3-ej3k-ko2r54uzutxt@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://9w3yl0lt-31zt-xocn-gdgj-cs9tena9mwhc@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://a1goittc-tpki-eqoh-r8i3-pkuezm0zqle3@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://3nxf5ar5-g2xq-ckn0-qebr-xeg5n25n2zfu@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

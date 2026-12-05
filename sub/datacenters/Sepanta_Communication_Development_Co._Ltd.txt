@@ -1,7 +1,7 @@
-trojan://vxbg5w2o-i7sy-w6cm-94h2-tzm95dxl17yt@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 07:54 ]
-trojan://r0dmc1ky-2kt8-77y7-lvxo-ijgvn7euysf4@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://1ayr6lk5-fts4-qne0-r3rp-vmieprxvslzk@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://m02k3ml3-54eo-kmqi-7qq4-35fdegfg28nk@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 17:52 ]
+trojan://ttigx455-bvgz-mdkv-ae6o-4l9a8fyuo0ez@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://pmymocn3-4id9-8fxc-w2yp-02ayzhwixo7y@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://fb5c43f4-bd23-453d-a3cf-45ad5b9c020b@85.133.244.214:443?type=ws&security=none&path=/#IR 🇮🇷 ┇ VLESS-WS-NTLS - Sepanta Communication Development Co. Ltd ┇ 85.133.244.214
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiTWZrSWdmUTFXOHhkVW1KMmlibU9Od0lCWDAxL1JoSWlyNkxCRWl6RjJJPQ@n1.cover20.ir:38760#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Sepanta Communication Development Co. Ltd ┇ 85.133.244.11
-trojan://j4fcgxwc-topv-3o5g-7lnz-r2fjtrg5vq5w@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://8po7v83i-6ji0-d4ut-m4nc-vf6rkokqjohc@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://tode0386-trrq-y90b-fmnr-l4rgq16rznla@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://vahwb7yt-a4sp-9zgd-9m1l-et3ngfo5viie@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,7 +1,8 @@
-trojan://k38u03uj-rxr1-sj9f-2zv5-u11xjm068r15@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 07:54 ]
-trojan://n6xoz55w-dngu-5js6-lj24-6zavtkon9pfe@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://x65mmtvv-of3h-l2ih-mbf3-kdrca1howz4z@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://4d84mjin-gfbb-qrv4-cfzb-ru6wkbjt3yym@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 17:52 ]
+trojan://k7l6degi-tasb-q50r-hjge-wxw2fsyyhu3g@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://yzbw9wwu-3nnm-aict-ra0x-at82s7j2p9fi@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://c7e9c591-2764-423a-afca-efbd010fd396@185.195.69.119:2053?type=ws&security=tls&path=/&sni=forfreeuse.sub-flow.online&fp=chrome#CH 🇨🇭 ┇ VLESS-WS-TLS - Datasource AG ┇ 185.195.69.119
 vless://a04c750d-3b71-493b-b2c1-6473ff1209dd@79.132.141.248:8443?type=tcp&security=reality&sni=npdev.uk&fp=firefox&pbk=rp_TkuctK207nrtJP6AYTvsWWkHToQLtRLOSYP3zpg0&sid=32aa#CH 🇨🇭 ┇ VLESS-TCP-RLT - Datasource AG ┇ 79.132.141.248
 trojan://8d047125-8467-4724-bb62-ef64405dca78@91.192.102.92:443?sni=joss.gpj1.web.id&peer=joss.gpj1.web.id&security=tls#CH 🇨🇭 ┇ TROJAN-TCP-TLS - Datasource AG ┇ 91.192.102.92
-trojan://bjd2a6ml-c5x5-gdbb-nduu-8awrszsivp06@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://am5s7sui-wa58-718w-kywj-fy4j1jqiv7h7@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://l5jbuiww-vz32-b0ma-7fby-ggn01yxc08xc@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://fq9k083n-wg1w-d724-9yzx-ttbzgxbmga98@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

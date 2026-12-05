@@ -1,14 +1,14 @@
-trojan://gxdjm827-3mjy-a4gy-lgzx-gm0c1gyx9var@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 07:54 ]
-trojan://o3m79w0v-9jzh-apsx-ajh6-coi4qjezecwk@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://ewswswp6-0bx5-i45e-g9kc-hmh9cn88glz0@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://0ad875ef-b751-46e3-aa89-e1ae20e43bcc@us.onecloudtraining.com:443?type=xhttp&security=tls&path=/media/v1/push/NKdRufUu3q&sni=us.onecloudtraining.com&fp=chrome#AE 🇦🇪 ┇ VLESS-XHTTP-TLS - Packet Star Networks Limited ┇ 194.46.58.133
+trojan://nnn0w2ii-qkmb-216p-9vwh-eca93grri9k6@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 17:52 ]
+trojan://7sujn1a0-mfxl-at12-25hu-e1tvqbby5tx4@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://d4nux0bi-kbue-8s91-ka0n-f2ndi40eevje@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://7a46821a-fbd6-36e8-6a92-31b25d114920@111.235.151.68:9443?type=tcp&security=tls&sni=demsn.welnax.ir&fp=chrome&flow=xtls-rprx-vision#AE 🇦🇪 ┇ VLESS-TCP-TLS - Packet Star Networks Limited ┇ 111.235.151.68
 vless://0ad875ef-b751-46e3-aa89-e1ae20e43bcc@proxy.onecloudtraining.com:443?type=xhttp&security=tls&path=/assets/v1/segment/tNDnAEKWSp&sni=proxy.onecloudtraining.com#AE 🇦🇪 ┇ VLESS-XHTTP-TLS - Packet Star Networks Limited ┇ 194.46.58.130
-vless://ace33fb8-c593-4b17-8f72-f3359b6e9638@eng0.khovanski.mom:2053?type=tcp&security=reality&sni=eng0.khovanski.mom&fp=firefox&flow=xtls-rprx-vision&pbk=372lhUM0WJWBCShaAu0u3JGvIqCWGvBRRXQyjsAHt0Q&sid=685ffe8ade96f0b2#US 🇺🇸 ┇ VLESS-TCP-RLT - Packet Star Networks Limited ┇ 45.139.197.28
-vless://2346c67d-698a-1830-8cc4-8b1aa4beefc9@111.235.151.23:1820?type=tcp&security=none#AE 🇦🇪 ┇ VLESS-TCP-NTLS - Packet Star Networks Limited ┇ 111.235.151.23
 vless://5da871c5-3629-4fba-b361-4124afba7022@111.235.151.70:11754?type=ws&security=none&path=/ukdir#AE 🇦🇪 ┇ VLESS-WS-NTLS - Packet Star Networks Limited ┇ 111.235.151.70
-vless://0ad875ef-b751-46e3-aa89-e1ae20e43bcc@download.onecloudtraining.com:443?type=xhttp&security=tls&path=/stream/v3/upload/KAawhnLCtp&sni=download.onecloudtraining.com&fp=firefox#AE 🇦🇪 ┇ VLESS-XHTTP-TLS - Packet Star Networks Limited ┇ 194.46.58.132
-vless://0ad875ef-b751-46e3-aa89-e1ae20e43bcc@fetch.onecloudtraining.com:443?type=xhttp&security=tls&path=/cdn/v2/blob/uvUWSZiudw&sni=fetch.onecloudtraining.com&fp=chrome#AE 🇦🇪 ┇ VLESS-XHTTP-TLS - Packet Star Networks Limited ┇ 194.46.58.129
-vless://7a46821a-fbd6-36e8-6a92-31b25d114920@demsn.welnax.ir:9443?type=tcp&security=tls&sni=demsn.welnax.ir&fp=chrome&flow=xtls-rprx-vision#AE 🇦🇪 ┇ VLESS-TCP-TLS - Packet Star Networks Limited ┇ 111.235.151.68
+vless://0ad875ef-b751-46e3-aa89-e1ae20e43bcc@us.onecloudtraining.com:443?type=xhttp&security=tls&path=/media/v1/push/NKdRufUu3q&sni=us.onecloudtraining.com&fp=chrome#AE 🇦🇪 ┇ VLESS-XHTTP-TLS - Packet Star Networks Limited ┇ 194.46.58.133
+vless://ace33fb8-c593-4b17-8f72-f3359b6e9638@eng0.khovanski.mom:2053?type=tcp&security=reality&sni=eng0.khovanski.mom&fp=firefox&flow=xtls-rprx-vision&pbk=372lhUM0WJWBCShaAu0u3JGvIqCWGvBRRXQyjsAHt0Q&sid=685ffe8ade96f0b2#US 🇺🇸 ┇ VLESS-TCP-RLT - Packet Star Networks Limited ┇ 45.139.197.28
 vless://0ad875ef-b751-46e3-aa89-e1ae20e43bcc@assets.onecloudtraining.com:443?type=xhttp&security=tls&path=/static/v1/blob/SUBAhgozTk&sni=assets.onecloudtraining.com&fp=chrome#AE 🇦🇪 ┇ VLESS-XHTTP-TLS - Packet Star Networks Limited ┇ 194.46.58.131
-trojan://gqa7e25y-jchc-nf2r-rsso-rj51ucu8cf9a@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://wua8m9tc-4hy5-2bf1-y230-kojj9djgm7r0@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://2346c67d-698a-1830-8cc4-8b1aa4beefc9@111.235.151.23:1820?type=tcp&security=none#AE 🇦🇪 ┇ VLESS-TCP-NTLS - Packet Star Networks Limited ┇ 111.235.151.23
+vless://0ad875ef-b751-46e3-aa89-e1ae20e43bcc@fetch.onecloudtraining.com:443?type=xhttp&security=tls&path=/cdn/v2/blob/uvUWSZiudw&sni=fetch.onecloudtraining.com&fp=chrome#AE 🇦🇪 ┇ VLESS-XHTTP-TLS - Packet Star Networks Limited ┇ 194.46.58.129
+vless://0ad875ef-b751-46e3-aa89-e1ae20e43bcc@download.onecloudtraining.com:443?type=xhttp&security=tls&path=/stream/v3/upload/KAawhnLCtp&sni=download.onecloudtraining.com&fp=firefox#AE 🇦🇪 ┇ VLESS-XHTTP-TLS - Packet Star Networks Limited ┇ 194.46.58.132
+trojan://qv5vfjqa-jmnw-pimf-w33f-mwh1ngctlliz@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://6ruwoaks-pumd-j8kt-f9uu-wq739hy9q95e@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

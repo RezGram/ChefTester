@@ -1,9 +1,9 @@
-trojan://f6lm075y-oepq-1ky6-3171-8sygnvfx5kkf@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 07:54 ]
-trojan://2tc4jt0n-5loj-bpxd-in9n-w2i1h0vtxmsb@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://5jwy17h6-6vxj-soj6-whkn-ajegyhyxylis@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://6f1f7a2f-88ac-4dd4-8f21-131c4d075242@64.49.13.77:8443?type=ws&security=none&path=/#US 🇺🇸 ┇ VLESS-WS-NTLS - CRUNCHBITS ┇ 64.49.13.77
+trojan://8i33x7jy-bfln-9wf1-66xs-2mvg388gj3lw@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 17:52 ]
+trojan://7vbiahy9-x04m-0010-ofzo-lydfoetdr7ra@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://u86x0or0-6nrn-3zmx-qpca-psr5rdhhu5pa@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://683680cc-7de6-40a1-80ae-acfb02b16100@so8.fereshtehagonahnemikonnad.ir:18444?type=tcp&security=tls&sni=so8.fereshtehagonahnemikonnad.ir&fp=chrome#US 🇺🇸 ┇ VLESS-TCP-TLS - CRUNCHBITS ┇ 64.49.13.54
+vless://6f1f7a2f-88ac-4dd4-8f21-131c4d075242@64.49.13.77:8443?type=ws&security=none&path=/#US 🇺🇸 ┇ VLESS-WS-NTLS - CRUNCHBITS ┇ 64.49.13.77
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsWlp6Zm8xbXFIN1BxbmxvQW9nZGkyWEJobGdpb2ZNeQ@64.49.13.12:2089#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - CRUNCHBITS ┇ 64.49.13.12
 vless://ad1a0725-3e51-4c88-8548-e98e593c7e63@dns3.m3hrzd.ir:8010?type=tcp&security=reality&sni=activision.com&fp=edge&pbk=Vtx_JlcgqBDRv8XWimo41kgKuZdxvSUzkQR62188xWQ&sid=5ed0c99dd6c79bb5#US 🇺🇸 ┇ VLESS-TCP-RLT - CRUNCHBITS ┇ 64.49.12.39
-trojan://k9t2i8zr-ihn6-nbxc-7dkt-p81p4vvvu2f9@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://udjsqm1o-4sdi-a2ar-qwnk-jcdr18sqwzva@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://43dq7qzg-udwf-kp3u-xcv7-lb1698m0yeum@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://32wzrkzd-zh63-w5zt-s8ce-vnjf7nprgvik@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

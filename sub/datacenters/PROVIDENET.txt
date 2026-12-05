@@ -1,6 +1,7 @@
-trojan://dmopfhyx-e2jk-3fkb-x86y-at3kjx7vw349@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 07:54 ]
-trojan://hzhiv89w-vase-3suv-zlqo-1q59mym7gk15@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://ox2es68c-ofqk-rzup-04ah-qnijxjh1r2cx@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://hhgvlllw-zx4s-i7te-ij9g-qnbs78ncxcab@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 17:52 ]
+trojan://ya08ofai-v01o-s2m2-2txa-0e60igabnun3@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://ovwm3r0d-ueuz-6sg2-bxlh-o3pnhuabvtwh@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://c80d6b6d-83b1-4cf7-a43b-08932420cbcb@de1-global.mikro-host.com:443?type=ws&security=tls&path=assets&sni=global.mikro-host.com&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - PROVIDENET ┇ 216.86.71.18
-trojan://11ao4qxm-1p8b-yxby-bdl9-96o8fxmsseqc@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://5lhe0igl-ssui-rpfp-c7f0-pviz091e0opg@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://a0e3bb7e-2cdb-4a55-98e4-4cc3d5d5c78e@216.86.71.85:8080?type=tcp&security=none&path=/#US 🇺🇸 ┇ VLESS-TCP-NTLS - PROVIDENET ┇ 216.86.71.85
+trojan://au0ljb9q-b6bn-7fgp-oas8-iw70wk5ihnst@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://67uws3vl-k8oe-kq93-x143-f8r2wj4q4c8g@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
