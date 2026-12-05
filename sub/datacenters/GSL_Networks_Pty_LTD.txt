@@ -1,11 +1,11 @@
-trojan://nvnedk3r-ghjt-l1sl-brhe-ht6zbulbhhlm@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 02:47 ]
-trojan://anpjofje-1jfe-w0rq-ebye-xo9bc6zx094a@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://t9dcnbr6-zlcj-1hys-of12-ys82j7lebvl0@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://zwxajmsb-aohf-sxdj-0ifu-dv2nwz95d56f@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 07:54 ]
+trojan://2zq7dwqw-l3vc-ha14-1dum-mmsqp6hy1fap@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://qjkk4rm9-btrt-9fzj-79hb-b0zfoncgjg9o@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://d53f098c-c146-4c16-b8fc-263743fdb6b3@203.23.179.147:8443?type=tcp&security=reality&sni=palworld.mega-play.app&pbk=ADsgS2NlS_Mi16n8h1beCVgWL4KvNj5tnRg9qYzFG14&sid=ae47480fa46b76b0#DE 🇩🇪 ┇ VLESS-TCP-RLT - GSL Networks Pty LTD ┇ 203.23.179.147
+vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@203.57.82.106:443?type=tcp&security=reality&sni=api-gw-net.galioncc.com&fp=firefox&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&sid=9a3f6c21d8e047b5#GB 🇬🇧 ┇ VLESS-TCP-RLT - GSL Networks Pty LTD ┇ 203.57.82.106
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@173.244.56.6:443#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - GSL Networks Pty LTD ┇ 173.244.56.6
 vless://fa081e9f-7574-0002-8928-31aa5ac923c7@203.23.179.123:443?type=tcp&security=reality&sni=de1-b.sbcweb.net&fp=firefox&flow=xtls-rprx-vision&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&sid=868419504747f6de#DE 🇩🇪 ┇ VLESS-TCP-RLT - GSL Networks Pty LTD ┇ 203.23.179.123
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@203.27.107.67:52014?type=tcp&security=reality&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#SG 🇸🇬 ┇ VLESS-TCP-RLT - GSL Networks Pty LTD ┇ 203.27.107.67
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@173.244.56.9:443#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - GSL Networks Pty LTD ┇ 173.244.56.9
-vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@203.57.82.106:443?type=tcp&security=reality&sni=api-gw-net.galioncc.com&fp=firefox&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&sid=9a3f6c21d8e047b5#GB 🇬🇧 ┇ VLESS-TCP-RLT - GSL Networks Pty LTD ┇ 203.57.82.106
-vless://d53f098c-c146-4c16-b8fc-263743fdb6b3@203.23.179.147:8443?type=tcp&security=reality&sni=palworld.mega-play.app&pbk=ADsgS2NlS_Mi16n8h1beCVgWL4KvNj5tnRg9qYzFG14&sid=ae47480fa46b76b0#DE 🇩🇪 ┇ VLESS-TCP-RLT - GSL Networks Pty LTD ┇ 203.23.179.147
-trojan://16qccubt-mbhh-p1e2-f7nk-1z8aed4o93o3@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://rs4oldyl-1vky-c3ml-g2wo-332hprwsux9m@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://gkh34rqx-7l0d-fo1b-fkoj-3tcpvod3cymf@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://936ixgx3-065v-oep7-b64h-ir3434j1sfjf@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

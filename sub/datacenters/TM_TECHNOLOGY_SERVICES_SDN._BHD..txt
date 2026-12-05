@@ -1,7 +1,7 @@
-trojan://k9iav1rv-dvwc-zbmo-cbyi-0c1w95vrqhv7@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 02:47 ]
-trojan://wp2sz9rm-nfeo-au19-76l4-bwrjiza2ry9d@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://9cvc5dd4-hx1l-lakf-8fkj-5rgp8d1g24ym@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://l55fz7ly-qmoi-mnrz-lm4e-fi63keslujat@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 07:54 ]
+trojan://40kmoe1n-7ns4-x8wz-ufcf-qzthipf6aymf@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://fvgbewmw-w79p-l9ry-9d7p-j7afraba8hbf@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://a13df940-020c-465f-bc89-ee5279b5cd6a@210.186.12.244:443?type=ws&security=tls&path=/?proxyip&sni=kkd.ylks.link#MY 🇲🇾 ┇ VLESS-WS-TLS - TM TECHNOLOGY SERVICES SDN. BHD. ┇ 210.186.12.244
 ss://YWVzLTI1Ni1nY206MTIzNDU2@1.9.6.3:0#MY 🇲🇾 ┇ SHADOWSOCKS-TCP-NTLS - TM TECHNOLOGY SERVICES SDN. BHD. ┇ 1.9.6.3
-trojan://kfakv6m3-yalk-h6y6-8lpm-lcp3c5j3kot8@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://3rad0yho-7fxs-egj9-f0ci-kxu0vt890i9a@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://0tzc1xa6-60qb-h078-773g-f0rrus1j0nrc@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://eymdr5jr-8ogq-dypc-uxc8-yq50ar18qhd2@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

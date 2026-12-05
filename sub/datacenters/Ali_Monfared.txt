@@ -1,8 +1,8 @@
-trojan://7rfj551p-50pv-df9h-3ahj-kw3lcwas8zax@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 02:47 ]
-trojan://zpqwq3vk-lysd-wso2-8d8n-j0okdgelcfbm@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://w0sj4u4b-guom-e9i4-0a70-ed8bhbt0xcnt@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://wq30wwu8-6x4q-m4or-r2n0-exlcb8a29mq2@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-05 | 07:54 ]
+trojan://7s1wg4tf-lgaa-obnx-9kkp-0we5dt8hmukz@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://f5w6ur7a-06fp-ltc9-hrdp-tbj6rbgtx7w9@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://f50bfcd5-aaf3-458c-e146-7b8a8ee29f9a@0:0:0:0:0:ffff:d417:d6ca:29601?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Ali Monfared ┇ 0:0:0:0:0:ffff:d417:d6ca
-vless://46153d1a-ebe7-4218-9155-19618285a286@ir.bamtech.site:1720?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Ali Monfared ┇ 185.124.175.191
 vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEFsaSBNb25mYXJlZCBcdTI1MDcgMTg4LjIxMi45Ny40MCIsImFkZCI6IjE4OC4yMTIuOTcuNDAiLCJwb3J0Ijo1NzY4MiwiaWQiOiI3M2VjYzVkMy0yMzZlLTRkYmUtODA5YS00OTQ4NDI3N2ExMGYiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSJ9
-trojan://hzebsozg-fk9s-yxbq-jhgf-c66vv4ektn25@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://i0ohjtw7-p9q9-96sf-rk1r-82vujuamc1ow@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://46153d1a-ebe7-4218-9155-19618285a286@ir.bamtech.site:1720?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Ali Monfared ┇ 185.124.175.191
+trojan://64xwc6p4-n9mr-n4go-3iks-a7beiwba7zb8@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://9yes6m31-l35c-he3j-x18l-3hq6uo6sgv6u@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
